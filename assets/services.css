@@ -88,11 +88,11 @@
   color: #365d70;
   font-size: .875rem;
   font-weight: 600;
-  letter-spacing: .055em;
+  letter-spacing: 0;
   line-height: 1.55;
 }
 
-.service-feature-copy h3 {
+.service-feature-copy :is(h2,h3) {
   margin: 0 0 15px;
   font-size: clamp(1.5rem, 2.6vw, 2.35rem);
   font-weight: 500;
@@ -102,7 +102,7 @@
   text-wrap: balance;
 }
 
-.service-feature-lead .service-feature-copy h3 {
+.service-feature-lead .service-feature-copy :is(h2,h3) {
   color: inherit;
   font-size: clamp(1.85rem, 3.1vw, 2.8rem);
 }

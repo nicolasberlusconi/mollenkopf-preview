@@ -11,7 +11,7 @@
   const label = toggle.querySelector('.motion-label');
   const icon = toggle.querySelector('.motion-icon');
   const status = root.querySelector('.flow-status');
-  const controls = root.querySelector('.stage-controls');
+  const panel = root.querySelector('.flow-panel');
   const announcement = root.querySelector('.stage-announcement');
   // Illustrative layouts: inspect connections, simplify, coordinate and improve.
   const layouts = [
@@ -32,6 +32,8 @@
   let frame;
   let positions = layouts[0].map(p => p.slice());
   let transition = null;
+  const interactionPaused = () => (focusPaused || hoverPaused) && !explicitPlay;
+  const transitionPaused = () => paused || reduce.matches || (!manual && interactionPaused());
   const render = () => {
     nodes.forEach((node, i) => node.setAttribute('transform', 'translate(' + positions[i][0].toFixed(2) + ' ' + positions[i][1].toFixed(2) + ')'));
     paths.forEach(path => {
@@ -42,7 +44,7 @@
     });
   };
   const tick = now => {
-    if (!transition || !visible || paused || reduce.matches) { frame = null; return; }
+    if (!transition || !visible || transitionPaused()) { frame = null; return; }
     const progress = Math.min((now - transition.start) / 1600, 1);
     const t = progress < .5 ? 4 * progress * progress * progress : 1 - Math.pow(-2 * progress + 2, 3) / 2;
     positions = transition.from.map((point, i) => point.map((v, axis) => v + (transition.to[i][axis] - v) * t));
@@ -51,7 +53,7 @@
     else { frame = null; transition = null; }
   };
   const clearCycle = () => { clearTimeout(cycleTimer); cycleTimer = null; };
-  const canCycle = () => visible && !paused && !manual && !reduce.matches && (!focusPaused || explicitPlay) && !hoverPaused;
+  const canCycle = () => visible && !paused && !manual && !reduce.matches && !interactionPaused();
   const schedule = () => {
     clearCycle();
     root.classList.toggle('is-autoplay', canCycle());
@@ -72,7 +74,6 @@
       render();
     } else {
       transition = {from:positions.map(p => p.slice()),to:layouts[stage],start:performance.now()};
-      frame = requestAnimationFrame(tick);
     }
     updateMotion();
   };
@@ -80,13 +81,14 @@
   const updateMotion = () => {
     root.classList.toggle('is-paused', paused);
     root.classList.toggle('is-reduced-motion', reduce.matches);
+    root.classList.toggle('is-interaction-paused', interactionPaused());
     label.textContent = reduce.matches ? 'Statische Ansicht' : paused || manual ? 'Automatisch abspielen' : 'Ablauf pausieren';
-    status.textContent = 'Schritt ' + (stage + 1) + ' von 4 · ' + (reduce.matches ? 'Statische Ansicht' : manual ? 'Manuell ausgewählt' : paused ? 'Pausiert' : focusPaused && !explicitPlay || hoverPaused ? 'Ansicht angehalten' : 'Automatischer Ablauf');
+    status.textContent = 'Schritt ' + (stage + 1) + ' von 4 · ' + (reduce.matches ? 'Statische Ansicht' : manual ? 'Manuell ausgewählt' : paused ? 'Pausiert' : interactionPaused() ? 'Ansicht angehalten' : 'Automatischer Ablauf');
     root.classList.toggle('is-manual', manual);
     toggle.setAttribute('aria-label', label.textContent);
     icon.textContent = reduce.matches ? '—' : paused || manual ? '▷' : 'Ⅱ';
     toggle.disabled = reduce.matches;
-    if (paused || reduce.matches) {
+    if (transitionPaused()) {
       cancelAnimationFrame(frame);
       frame = null;
       if (reduce.matches) { positions = layouts[stage].map(p => p.slice()); transition = null; render(); }
@@ -104,10 +106,28 @@
     else { paused = true; explicitPlay = false; }
     updateMotion();
   });
-  root.addEventListener('focusin', () => { focusPaused = true; explicitPlay = false; updateMotion(); });
-  root.addEventListener('focusout', () => queueMicrotask(() => { focusPaused = root.contains(document.activeElement); if (!focusPaused) explicitPlay = false; updateMotion(); }));
-  controls.addEventListener('pointerenter', () => { hoverPaused = true; updateMotion(); });
-  controls.addEventListener('pointerleave', () => { hoverPaused = false; updateMotion(); });
+  const hasDescendantFocus = element => element !== root && root.contains(element);
+  root.addEventListener('focusin', event => {
+    focusPaused = hasDescendantFocus(event.target);
+    if (focusPaused) explicitPlay = false;
+    updateMotion();
+  });
+  root.addEventListener('focusout', () => queueMicrotask(() => {
+    focusPaused = hasDescendantFocus(document.activeElement);
+    if (!focusPaused) explicitPlay = false;
+    updateMotion();
+  }));
+  panel.addEventListener('pointerenter', event => {
+    if (event.pointerType !== 'mouse') return;
+    hoverPaused = true;
+    explicitPlay = false;
+    updateMotion();
+  });
+  panel.addEventListener('pointerleave', event => {
+    if (event.pointerType !== 'mouse') return;
+    hoverPaused = false;
+    updateMotion();
+  });
   reduce.addEventListener('change', updateMotion);
   const setVisible = next => {
     visible = next && !document.hidden;

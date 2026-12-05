@@ -31,6 +31,7 @@
 .service-detail-visual figcaption{font-size:.75rem;color:#526d7b;margin-top:12px}
 .service-region{font-size:.875rem;line-height:1.8;color:#35566a;margin-top:24px;border-top:1px solid #d0dce1;padding-top:18px}
 .page-intro h1,.experience-list h2,.topic-grid h3,.support-panel{hyphens:auto;overflow-wrap:normal}
+.page-intro h1{hyphens:manual;text-wrap:balance}
 .contact-preparation{background:#eef3f4}
 .preparation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:38px}
 .preparation-grid article{border-top:2px solid #8baebc;padding-top:22px}

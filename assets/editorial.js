@@ -10,6 +10,9 @@
   const toggle = root.querySelector('.motion-toggle');
   const label = toggle.querySelector('.motion-label');
   const icon = toggle.querySelector('.motion-icon');
+  const status = root.querySelector('.flow-status');
+  const controls = root.querySelector('.stage-controls');
+  const announcement = root.querySelector('.stage-announcement');
   // Illustrative layouts: inspect connections, simplify, coordinate and improve.
   const layouts = [
     [[65,95],[115,265],[60,405],[285,70],[340,260],[260,430],[535,125],[510,300],[570,405],[780,75],[740,230],[790,425]],
@@ -17,6 +20,12 @@
     [[85,160],[85,255],[85,350],[300,160],[300,255],[300,350],[535,160],[535,255],[535,350],[760,160],[760,255],[760,350]],
     [[85,110],[85,255],[85,400],[310,155],[310,255],[310,355],[535,155],[535,255],[535,355],[760,110],[760,255],[760,400]]
   ];
+  const cycleDuration = 10000;
+  let cycleTimer;
+  let manual = false;
+  let focusPaused = false;
+  let hoverPaused = false;
+  let explicitPlay = false;
   let stage = 0;
   let paused = false;
   let visible = false;
@@ -41,6 +50,13 @@
     if (progress < 1) frame = requestAnimationFrame(tick);
     else { frame = null; transition = null; }
   };
+  const clearCycle = () => { clearTimeout(cycleTimer); cycleTimer = null; };
+  const canCycle = () => visible && !paused && !manual && !reduce.matches && (!focusPaused || explicitPlay) && !hoverPaused;
+  const schedule = () => {
+    clearCycle();
+    root.classList.toggle('is-autoplay', canCycle());
+    if (canCycle()) cycleTimer = setTimeout(() => select((stage + 1) % layouts.length), cycleDuration);
+  };
   const select = next => {
     stage = next;
     buttons.forEach((button, i) => {
@@ -58,14 +74,17 @@
       transition = {from:positions.map(p => p.slice()),to:layouts[stage],start:performance.now()};
       frame = requestAnimationFrame(tick);
     }
+    updateMotion();
   };
-  buttons.forEach((button, i) => button.addEventListener('click', () => select(i)));
+  buttons.forEach((button, i) => button.addEventListener('click', () => { manual = true; explicitPlay = false; select(i); announcement.textContent = (copies[i].innerText || copies[i].textContent).trim(); }));
   const updateMotion = () => {
     root.classList.toggle('is-paused', paused);
     root.classList.toggle('is-reduced-motion', reduce.matches);
-    label.textContent = reduce.matches ? 'Statische Darstellung' : paused ? 'Animation fortsetzen' : 'Animation pausieren';
+    label.textContent = reduce.matches ? 'Statische Ansicht' : paused || manual ? 'Automatisch abspielen' : 'Ablauf pausieren';
+    status.textContent = 'Schritt ' + (stage + 1) + ' von 4 · ' + (reduce.matches ? 'Statische Ansicht' : manual ? 'Manuell ausgewählt' : paused ? 'Pausiert' : focusPaused && !explicitPlay || hoverPaused ? 'Ansicht angehalten' : 'Automatischer Ablauf');
+    root.classList.toggle('is-manual', manual);
     toggle.setAttribute('aria-label', label.textContent);
-    icon.textContent = reduce.matches ? '—' : paused ? '＋' : 'Ⅱ';
+    icon.textContent = reduce.matches ? '—' : paused || manual ? '▷' : 'Ⅱ';
     toggle.disabled = reduce.matches;
     if (paused || reduce.matches) {
       cancelAnimationFrame(frame);
@@ -78,13 +97,22 @@
         frame = requestAnimationFrame(tick);
       }
     }
+    schedule();
   };
-  toggle.addEventListener('click', () => { paused = !paused; updateMotion(); });
+  toggle.addEventListener('click', () => {
+    if (paused || manual) { paused = false; manual = false; explicitPlay = true; }
+    else { paused = true; explicitPlay = false; }
+    updateMotion();
+  });
+  root.addEventListener('focusin', () => { focusPaused = true; explicitPlay = false; updateMotion(); });
+  root.addEventListener('focusout', () => queueMicrotask(() => { focusPaused = root.contains(document.activeElement); if (!focusPaused) explicitPlay = false; updateMotion(); }));
+  controls.addEventListener('pointerenter', () => { hoverPaused = true; updateMotion(); });
+  controls.addEventListener('pointerleave', () => { hoverPaused = false; updateMotion(); });
   reduce.addEventListener('change', updateMotion);
   const setVisible = next => {
     visible = next && !document.hidden;
     root.classList.toggle('is-in-view', visible);
-    if (!visible) { cancelAnimationFrame(frame); frame = null; }
+    if (!visible) { clearCycle(); root.classList.toggle('is-autoplay', false); cancelAnimationFrame(frame); frame = null; }
     else updateMotion();
   };
   let intersecting = false;

@@ -1,0 +1,16 @@
+# Mollenkopf Business Services GmbH
+
+> Vorschau. Noch nicht die freigegebene Produktionswebsite. Verbindliche Informationen stehen nach dem öffentlichen Start unter https://www.mollenkopf.ch.
+
+## Inhalte als Markdown
+
+- [Supply Chain Beratung & Management Support | Mollenkopf](/mollenkopf-preview/index.md): Peter Mollenkopf: Supply Chain Beratung und Management Support für KMU und grössere Unternehmen in Basel, Zürich und St. Gallen. 30 Jahre Erfahrung.
+- [Leistungen: Supply Chain, Projekte & Management | Mollenkopf](/mollenkopf-preview/services/index.md): Supply Chain und Logistik, Projekt- und Qualitätsmanagement sowie Strategie und Management Support in der Deutschschweiz.
+- [Supply Chain Beratung & Logistik Schweiz | Mollenkopf](/mollenkopf-preview/services/scm-logistics/index.md): Peter Mollenkopf: Supply Chain & Logistik für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell.
+- [Management Support & Strategieberatung | Mollenkopf](/mollenkopf-preview/services/strategie_management/index.md): Peter Mollenkopf: Strategie & Management Support für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell.
+- [Projekt- & Qualitätsmanagement Schweiz | Mollenkopf](/mollenkopf-preview/services/projekt_qualitaetsmanagement/index.md): Peter Mollenkopf: Projekt- & Qualitätsmanagement für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell.
+- [Peter Mollenkopf: Erfahrung & Laufbahn | Mollenkopf](/mollenkopf-preview/ueber-mich/index.md): Lernen Sie Peter Mollenkopf kennen: langjährige Führungs- und Supply Chain Erfahrung bei Scana / Saviva, Aligro und der Sulser Group.
+- [Projekte & Kompetenzen von Peter Mollenkopf](/mollenkopf-preview/projekte-und-kompetenzen/index.md): Erfahrungshintergrund in Supply Chain, Digitalisierung, Infrastruktur, Qualitätsmanagement und Führung aus früheren Aufgaben und geleiteten Projekten.
+- [Kontakt | Peter Mollenkopf, Basel](/mollenkopf-preview/kontakt/index.md): Kontaktieren Sie Peter Mollenkopf per E-Mail oder LinkedIn. Supply Chain Beratung und Management Support in Basel und der Deutschschweiz.
+- [Impressum | Mollenkopf Business Services](/mollenkopf-preview/impressum/index.md): Unternehmensangaben und Kontakt von Mollenkopf Business Services GmbH in Basel.
+- [Datenschutz – Vorschau | Mollenkopf Business Services](/mollenkopf-preview/datenschutzerklaerung/index.md): Hinweis zur noch ausstehenden endgültigen Datenschutzerklärung von Mollenkopf Business Services.

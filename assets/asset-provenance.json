@@ -4,5 +4,15 @@
     "management": "AI-generated illustrative planning scene, 4 December 2026",
     "project-quality": "AI-generated illustrative infrastructure scene, 4 December 2026"
   },
-  "disclosure": "These images do not depict Peter, his clients, staff or completed projects. Peter's separate portrait is authentic."
+  "disclosure": "These images do not depict Peter, his clients, staff or completed projects. Peter's separate portrait is authentic.",
+  "career_road": {
+    "description": "AI-generated illustrative road as a metaphor for the professional journey; not an actual client site or documented trip.",
+    "date": "2026-12-14",
+    "tool": "Built-in image_gen",
+    "prompt": "Understated editorial photograph of an empty winding road through rolling Swiss countryside, overcast light, restrained cool palette, no text, people, vehicles or logos.",
+    "files": [
+      "career-road-640.webp",
+      "career-road-1200.webp"
+    ]
+  }
 }

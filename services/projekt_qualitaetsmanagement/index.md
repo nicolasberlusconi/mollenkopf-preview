@@ -1,6 +1,6 @@
 ---
 title: "Projekt- & Qualitätsmanagement Schweiz | Mollenkopf"
-description: "Peter Mollenkopf: Projekt- & Qualitätsmanagement für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
+description: "Mollenkopf Business Services GmbH: Projekt- & Qualitätsmanagement für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
 canonical_url: "https://www.mollenkopf.ch/services/projekt_qualitaetsmanagement/"
 language: de-CH
 status: preview
@@ -13,16 +13,13 @@ robots: noindex, nofollow
 
 Digitalisierung, Prozesse und Infrastruktur weiterentwickeln. Mit klaren Verantwortlichkeiten, nachvollziehbaren Prioritäten und einem Blick für den laufenden Betrieb.
 
-Für KMU und grössere Unternehmen.
-Basel und Deutschschweiz · Vor Ort und virtuell.
-
 [Ihre Aufgabe besprechen](/mollenkopf-preview/kontakt/)
 
 ## Aus einem Vorhaben soll eine tragfähige Lösung werden.
 
 Veränderungen betreffen Menschen, Abläufe und Systeme gleichzeitig. Eine strukturierte Projektführung verbindet diese Perspektiven und behält die Umsetzung im Blick.
 
-### So kann ich Sie unterstützen
+### So können wir Sie unterstützen
 
 - Projektziele, Aufgaben und Verantwortlichkeiten klären
 - Digitalisierungs- und Infrastrukturvorhaben begleiten
@@ -50,20 +47,14 @@ beruflicher Praxis
 
 Infrastrukturprojekte, integrierte Managementsysteme und Erfahrung mit ISO-Zertifizierungsprojekten.
 
-[Den Erfahrungshintergrund ansehen](/mollenkopf-preview/projekte-und-kompetenzen/#standorte)
+[Mehr über die Expertise erfahren](/mollenkopf-preview/projekte-und-kompetenzen/#standorte)
 
 ## Weitere Leistungsbereiche
 
-### Supply Chain & Logistik
+### Supply Chain Management & Logistik
 
 [Mehr erfahren](/mollenkopf-preview/services/scm-logistics/)
 
 ### Strategie & Management Support
 
 [Mehr erfahren](/mollenkopf-preview/services/strategie_management/)
-
-## Lassen Sie uns Ihre Aufgabe besprechen.
-
-Ein klarer Blick von aussen beginnt mit Ihrer Perspektive.
-
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Peter MollenkopfBerater und Sparringspartner  ](/mollenkopf-preview/ueber-mich/)

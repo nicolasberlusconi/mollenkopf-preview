@@ -25,4 +25,4 @@ Die Hostingplattform kann eigene technische Dienste einsetzen. Dies ist keine ab
 
 ## Kontaktlinks
 
-Die Kontaktlinks öffnen Ihr E-Mail-Programm beziehungsweise LinkedIn. Bei Fragen erreichen Sie uns unter [peter@mollenkopf.ch](mailto:peter@mollenkopf.ch) .
+Die Kontaktlinks öffnen Ihr E-Mail-Programm, LinkedIn beziehungsweise Google Maps. Die Karte ist ein externer Link; Google Maps wird erst beim Öffnen des Links aufgerufen. Bei Fragen erreichen Sie uns unter [peter@mollenkopf.ch](mailto:peter@mollenkopf.ch) .

@@ -33,10 +33,10 @@
 .role-options h3{font-size:1.125rem}.role-options p{font-size:1rem;line-height:1.7}
 /* A photo introduces the domain; a diagram explains how its parts relate. */
 .sub-service .service-hero{padding-bottom:clamp(50px,5.5vw,78px)}
-.sub-service .service-hero .breadcrumbs{color:#c3d6df}.sub-service .service-hero-grid{align-items:center}
-.sub-service .service-hero-image{position:relative;padding:16px 0 0 16px}
-.sub-service .service-hero-image:before{content:'';position:absolute;top:0;left:0;width:calc(100% - 16px);height:calc(100% - 46px);border:1px solid #55778c;pointer-events:none}
-.sub-service .service-hero-image img{position:relative;aspect-ratio:5/4}
+.sub-service .service-hero .breadcrumbs{color:#c3d6df}.sub-service .service-hero-grid{align-items:center;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr)}
+.sub-service .service-hero-image{position:relative;padding:0;width:100%;max-width:420px;justify-self:end}
+.sub-service .service-hero-image:before{content:none}
+.sub-service .service-hero-image img{position:relative;aspect-ratio:3/2}
 .sub-service .service-hero-copy h1{font-size:clamp(2.3rem,4.6vw,4.15rem)}
 .service-situation{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,100px)}
 .service-situation>div>h2{max-width:24ch;font-size:clamp(1.75rem,2.6vw,2.25rem)}.service-situation>div>p{margin-top:25px}
@@ -86,7 +86,7 @@
 .learning-section{color:#edf5f8;background:#102f3f}.learning-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,8vw,120px)}.learning-layout>div>p{margin-top:24px;color:#bbd4df;max-width:31ch}
 .learning-entry{display:grid;grid-template-columns:105px 1fr;gap:25px;padding:24px 0;border-top:1px solid #547583}.learning-entry:first-child{border-top:0;padding-top:0}.learning-entry:last-child{padding-bottom:0}.learning-entry>span{color:#aecfdb;font-size:.875rem}.learning-entry p{color:#edf5f8;line-height:1.7}
 /* Previous projects remain evidence, not a second service catalogue. */
-.expertise-opening{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(40px,8vw,115px);padding-bottom:52px}.expertise-opening h1{max-width:17ch}.expertise-opening .sub-lead{margin-top:26px}.expertise-opening p+p{margin-top:14px}
+.expertise-opening{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(40px,8vw,115px);padding-bottom:52px}.expertise-opening h1{max-width:17ch}.expertise-opening .sub-lead{margin-top:0}.expertise-opening p+p{margin-top:14px}
 .expertise-cover{margin:0;min-width:0}.expertise-cover img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}.expertise-cover figcaption{margin-top:12px;font-size:.875rem;color:var(--muted);line-height:1.6}
 .experience-chapter{padding-block:var(--sub-space)}.experience-chapter:nth-of-type(3){background:#f4f7f8}
 .experience-chapter-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7.5vw,105px);align-items:start}.experience-visual{min-width:0}.experience-visual img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
@@ -128,7 +128,7 @@
  .service-chapter{gap:30px;padding-block:36px}.service-chapter-photo{aspect-ratio:16/9}
  .is-reversed.service-chapter .service-chapter-photo,.is-reversed.service-chapter .service-chapter-copy,.is-reversed.experience-chapter .experience-visual,.is-reversed.experience-chapter .experience-chapter-copy{grid-column:auto;grid-row:auto}
  .service-chapter-copy h2{max-width:26ch}.sub-role-layout{gap:35px}.role-options>div{grid-template-columns:.85fr 1.15fr}
- .sub-service .service-hero-grid{grid-template-columns:1fr}.sub-service .service-hero-image{max-width:640px}.sub-service .service-hero-image img{aspect-ratio:16/10}
+ .sub-service .service-hero-grid{grid-template-columns:1fr}.sub-service .service-hero-image{max-width:440px;justify-self:start}.sub-service .service-hero-image img{aspect-ratio:16/9}
  .service-situation,.sub-focus-layout{gap:36px}.service-situation>div>h2{max-width:34ch}.sub-support{padding:26px 0 0;border-left:0;border-top:2px solid #7bafbf}
  .relationship-figure{max-width:640px;width:100%;justify-self:center}.sub-proof-layout{gap:28px}.proof-person img{width:85px;height:105px}
  .profile-hero-grid{grid-template-areas:"copy" "portrait" "actions";gap:0}.profile-portrait{margin-top:30px}.profile-portrait{justify-self:start;max-width:520px}.profile-portrait img{aspect-ratio:5/4;object-position:50% 23%}.profile-hero-copy .intro-copy{max-width:58ch}
@@ -142,7 +142,7 @@
 @media(max-width:480px){
  .sub-site h1{font-size:clamp(2rem,8.6vw,2.6rem)}.sub-site h2{font-size:clamp(1.6rem,6.9vw,2rem)}.sub-site h3{font-size:1.125rem}
  .sub-masthead,.profile-hero,.contact-page,.legal-opening{padding-top:24px}.sub-jumps{display:block}.sub-jumps a{min-height:48px;padding:13px 0;border-bottom:1px solid #c1d1d8}.sub-jumps a:last-child{border-bottom:0}
- .role-options>div{grid-template-columns:1fr;gap:10px}.sub-site .service-hero-copy h1{font-size:clamp(1.9rem,8vw,2.6rem)}.sub-service .service-hero-image{padding:10px 0 0 10px}.sub-service .service-hero-image:before{width:calc(100% - 10px)}
+ .role-options>div{grid-template-columns:1fr;gap:10px}.sub-site .service-hero-copy h1{font-size:clamp(1.9rem,8vw,2.6rem)}.sub-service .service-hero-image{padding:0}.sub-service .service-hero-image:before{width:calc(100% - 10px)}
  .relationship-figure{padding:22px 18px}.relationship-art{min-height:250px}
  .management-network{height:270px}.management-network:before{inset:25px 25px}.management-core{gap:10px;padding:12px}.management-node{font-size:.875rem;padding:8px 10px}
  .management-organisation,.management-operations{bottom:0;width:calc(50% - 6px);min-height:60px;display:flex;align-items:center;justify-content:center;text-align:center}
@@ -157,3 +157,6 @@
 @media print{
  .sub-contact-footer,.sub-jumps{display:none}.sub-section,.experience-chapter{padding-block:25px}.profile-hero,.contact-page,.learning-section,.relationship-figure{color:var(--ink);background:white}.learning-section p,.learning-entry>span,.contact-card p,.contact-email,.relationship-figure figcaption{color:var(--ink)}.contact-card{color:var(--ink);background:white;border:1px solid var(--line)}.service-chapter,.experience-chapter-layout,.career-entry,.learning-entry{break-inside:avoid}
 }
+
+/* A quiet ending replaces repeated contact panels. */
+.sub-page-divider{height:5px;background:var(--navy)}

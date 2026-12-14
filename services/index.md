@@ -9,13 +9,13 @@ robots: noindex, nofollow
 
 > Vorschau zur inhaltlichen Abstimmung. Der öffentliche Start ist noch ausstehend.
 
-# Leistungen im Überblick.
+# Unsere Leistungen im Überblick.
 
 Die richtige Unterstützung beginnt bei Ihrer Aufgabe.
 
 Von der unabhängigen Aussensicht bis zur operativen Verantwortung auf Zeit. Für KMU und grössere Unternehmen in der Deutschschweiz.
 
-## Supply Chain & Logistik
+## Supply Chain Management & Logistik
 
 Beschaffung, Lagerung und Distribution als Ganzes betrachten. Engpässe erkennen, Schnittstellen klären und Prozesse wirtschaftlich weiterentwickeln.
 
@@ -60,9 +60,3 @@ Verantwortung für Planung, Koordination und Umsetzung eines Vorhabens.
 ### Management auf Zeit
 
 Operative Unterstützung bei Engpässen oder in Veränderungsphasen.
-
-## Lassen Sie uns Ihre Aufgabe besprechen.
-
-Ein klarer Blick von aussen beginnt mit Ihrer Perspektive.
-
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Peter MollenkopfBerater und Sparringspartner  ](/mollenkopf-preview/ueber-mich/)

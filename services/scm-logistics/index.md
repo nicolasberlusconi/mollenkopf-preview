@@ -1,6 +1,6 @@
 ---
-title: "Supply Chain Beratung & Logistik Schweiz | Mollenkopf"
-description: "Peter Mollenkopf: Supply Chain & Logistik für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
+title: "Supply Chain Management & Logistik Schweiz | Mollenkopf"
+description: "Mollenkopf Business Services GmbH: Supply Chain Management & Logistik für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
 canonical_url: "https://www.mollenkopf.ch/services/scm-logistics/"
 language: de-CH
 status: preview
@@ -9,12 +9,9 @@ robots: noindex, nofollow
 
 > Vorschau zur inhaltlichen Abstimmung. Der öffentliche Start ist noch ausstehend.
 
-# Supply Chain & Logistik
+# Supply Chain Management & Logistik
 
 Beschaffung, Lagerung und Distribution als Ganzes betrachten. Engpässe erkennen, Schnittstellen klären und Prozesse wirtschaftlich weiterentwickeln.
-
-Für KMU und grössere Unternehmen.
-Basel und Deutschschweiz · Vor Ort und virtuell.
 
 [Ihre Aufgabe besprechen](/mollenkopf-preview/kontakt/)
 
@@ -22,7 +19,7 @@ Basel und Deutschschweiz · Vor Ort und virtuell.
 
 Wenn Schnittstellen unklar werden, Kosten schwer nachvollziehbar sind oder sich die Anforderungen verändern, schafft eine unabhängige Aussensicht Orientierung.
 
-### So kann ich Sie unterstützen
+### So können wir Sie unterstützen
 
 - Lieferketten und Warenflüsse analysieren
 - Lager-, Transport- und Distributionsprozesse weiterentwickeln
@@ -50,7 +47,7 @@ beruflicher Praxis
 
 Erfahrung mit Systemeinführungen, Distributionskonzepten und der Verbindung von Logistik und IT.
 
-[Den Erfahrungshintergrund ansehen](/mollenkopf-preview/projekte-und-kompetenzen/#systeme)
+[Mehr über die Expertise erfahren](/mollenkopf-preview/projekte-und-kompetenzen/#systeme)
 
 ## Weitere Leistungsbereiche
 
@@ -61,9 +58,3 @@ Erfahrung mit Systemeinführungen, Distributionskonzepten und der Verbindung von
 ### Projekt- & Qualitätsmanagement
 
 [Mehr erfahren](/mollenkopf-preview/services/projekt_qualitaetsmanagement/)
-
-## Lassen Sie uns Ihre Aufgabe besprechen.
-
-Ein klarer Blick von aussen beginnt mit Ihrer Perspektive.
-
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Peter MollenkopfBerater und Sparringspartner  ](/mollenkopf-preview/ueber-mich/)

@@ -14,7 +14,7 @@ robots: noindex, nofollow
 Führungserfahrung.
 Ein Blick für das Ganze.
 
-30 Jahre im Schweizer Supply Chain und Gastro-Markt. Heute als unabhängiger Berater und Sparringspartner für Ihr Unternehmen.
+35 Jahre Erfahrung in Logistik, Gastro und Unternehmensführung. Als unabhängiger Berater und Sparringspartner für Ihr Unternehmen.
 
 [Persönlich Kontakt aufnehmen](/mollenkopf-preview/kontakt/)
 
@@ -24,8 +24,6 @@ Ich möchte einen nachhaltigen Beitrag leisten und meine Führungserfahrung eins
 
 Als Partner, Berater und Führungspersönlichkeit unterstütze ich Teams und Organisationen. Meine Erfahrung verbindet Logistik, Projektmanagement, Infrastruktur und organisatorische Beratung mit Qualitätsmanagement und der Verbesserung von Geschäftsprozessen.
 
-Die Arbeit im deutsch- und französischsprachigen Schweizer Markt prägt meine Perspektive.
-
 Arbeitssprachen
 Deutsch
 Französisch
@@ -33,13 +31,19 @@ Englisch
 
 ## Berufliche Laufbahn.
 
-Von der Leitung eines Logistikzentrums bis zur Geschäftsführung.
+Ihre Logistik – meine Leidenschaft.
+
+- ab 2027
+
+### Mollenkopf Business Services GmbH
+
+Inhaber und Geschäftsführer
 
 - 2025–2026
 
 ### Sulser Logistics Solutions AG
 
-Geschäftsführer und Mitglied der Geschäftsleitung der Sulser Group
+Geschäftsführer und Mitglied der Geschäftsleitung Sulser Group
 
 - 2021–2024
 
@@ -47,17 +51,11 @@ Geschäftsführer und Mitglied der Geschäftsleitung der Sulser Group
 
 Leiter Supply Chain Management
 
-- 2019–2020
-
-### Saviva AG
-
-Leiter Nachhaltigkeit, Infrastruktur und Technik
-
-- 1999–2018
+- 1999–2020
 
 ### Scana Lebensmittel AG / Saviva AG
 
-Leiter Supply Chain Management und Mitglied der Geschäftsleitung
+Leiter Supply Chain Management, Nachhaltigkeit, Infrastruktur und Technik und Mitglied der Geschäftsleitung
 
 - 1990–1999
 
@@ -88,9 +86,3 @@ Hotelfachschule Luzern
 1982–1985
 
 Kochlehre in Basel
-
-## Lassen Sie uns Ihre Aufgabe besprechen.
-
-Ein klarer Blick von aussen beginnt mit Ihrer Perspektive.
-
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Peter MollenkopfBerater und Sparringspartner  ](/mollenkopf-preview/ueber-mich/)

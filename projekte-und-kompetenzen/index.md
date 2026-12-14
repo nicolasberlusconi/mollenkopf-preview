@@ -11,9 +11,9 @@ robots: noindex, nofollow
 
 # Projekte und Kompetenzen.
 
-30 Jahre Schweizer Praxis.
+Produkt aus 35 Jahren Industrieerfahrung.
 
-Diese Kompetenzfelder stammen aus früheren beruflichen Aufgaben und geleiteten Projekten. Sie bilden den Hintergrund von Peters heutiger Beratung.
+Diese Kompetenzfelder stammen aus früheren beruflichen Aufgaben und geleiteten Projekten. Sie bilden das Fundament der Kerntätigkeiten der Mollenkopf Business Services GmbH.
 
 - WAMAS
 - Warenwirtschaft
@@ -21,7 +21,7 @@ Diese Kompetenzfelder stammen aus früheren beruflichen Aufgaben und geleiteten 
 
 ## Warenflüsse und digitale Systeme.
 
-### Supply Chain & Logistik
+### Supply Chain Management & Logistik
 
 Verantwortung für Beschaffung, Lagerung und Distribution sowie für Planung und Steuerung der gesamten Supply Chain. Erfahrung mit nationalen Distributions-, Hub- und Plattformstrategien, Transportkonzepten und Fuhrparkmanagement.
 
@@ -37,7 +37,7 @@ Projektverantwortung bei der Einführung und Integration von WAMAS, Warenwirtsch
 
 ### Infrastruktur & Standortentwicklung
 
-Standortanalysen, Bau- und Infrastrukturprojekte sowie die Erneuerung von Logistikinfrastruktur während des laufenden Betriebs. Erfahrung in Planung, Budgetierung, Beschaffung und Koordination mit beteiligten Stellen.
+Standortanalysen, Bau- und Infrastrukturprojekte sowie die Erneuerung von Logistikinfrastruktur während des laufenden Betriebs. Erfahrung in Planung, Budgetierung, Beschaffung und Koordination mit Ämtern und Behörden.
 
 ### Qualitätsmanagement
 
@@ -58,9 +58,3 @@ Langjährige Führungserfahrung in personalintensiven Bereichen, einschliesslich
 Entwicklung nationaler Logistikkonzepte, Aufbau eines Geschäftsbereichs für Logistikdienstleistungen im Gastro- und Food-Bereich sowie standortübergreifende Projekte innerhalb der Migros Industrie.
 
 [Peters berufliche Laufbahn](/mollenkopf-preview/ueber-mich/#laufbahn)
-
-## Lassen Sie uns Ihre Aufgabe besprechen.
-
-Ein klarer Blick von aussen beginnt mit Ihrer Perspektive.
-
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Peter MollenkopfBerater und Sparringspartner  ](/mollenkopf-preview/ueber-mich/)

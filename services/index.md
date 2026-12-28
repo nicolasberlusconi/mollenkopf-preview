@@ -1,6 +1,6 @@
 ---
 title: "Leistungen: Supply Chain, Projekte & Management | Mollenkopf"
-description: "Supply Chain und Logistik, Projekt- und Qualitätsmanagement sowie Strategie und Management Support in der Deutschschweiz."
+description: "Supply Chain und Logistik, Projekt- und Qualitätsmanagement sowie Strategie und Management Support in der Deutsch- und Westschweiz."
 canonical_url: "https://www.mollenkopf.ch/services/"
 language: de-CH
 status: preview
@@ -13,7 +13,7 @@ robots: noindex, nofollow
 
 Die richtige Unterstützung beginnt bei Ihrer Aufgabe.
 
-Von der unabhängigen Aussensicht bis zur operativen Verantwortung auf Zeit. Für KMU und grössere Unternehmen in der Deutschschweiz.
+Von der unabhängigen Aussensicht bis zur operativen Verantwortung auf Zeit. Für KMU und grössere Unternehmen in der Deutsch- und Westschweiz.
 
 ## Supply Chain Management & Logistik
 
@@ -27,7 +27,7 @@ Beschaffung, Lagerung und Distribution als Ganzes betrachten. Engpässe erkennen
 
 ## Strategie & Management Support
 
-Eine erfahrene Aussensicht für Geschäftsleitung und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
+Eine erfahrene Aussensicht für Geschäftsleitungen und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
 
 - Strategische Unternehmens- & Organisationsberatung
 - Interim Management & Führungssupport
@@ -51,7 +51,7 @@ Die Bilder illustrieren die Leistungsbereiche und zeigen keine Kundenprojekte.
 
 ### Beratung und Sparring
 
-Eine unabhängige Perspektive für Geschäftsleitung und Führungsteams.
+Eine unabhängige Perspektive für Geschäftsleitungen und Führungsteams.
 
 ### Projektleitung
 

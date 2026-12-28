@@ -13,7 +13,7 @@ robots: noindex, nofollow
 
 Unternehmensangaben und Kontakt.
 
-## Unternehmen
+## Adresse
 
 Mollenkopf Business Services GmbH
 Hutgasse 4
@@ -23,8 +23,11 @@ Schweiz
 ## Kontakt
 
 [peter@mollenkopf.ch](mailto:peter@mollenkopf.ch)
-[LinkedIn-Profil von Peter Mollenkopf](https://www.linkedin.com/in/peter-mollenkopf-26a31b325/)
 
-## Stand dieser Vorschau
+## Bildnachweise
 
-Diese Vorschau enthält die bisher bestätigten Unternehmensangaben. Die abschliessenden rechtlichen Angaben werden vor dem öffentlichen Start geprüft und ergänzt.
+Porträt von Peter Mollenkopf und Logo: Bildmaterial der Mollenkopf Business Services GmbH. Die Vektorfassung des Logos basiert auf der bereitgestellten Vorlage.
+
+Die Illustrationen zu Supply Chain Management und Logistik, Strategie und Management Support sowie Projekt- und Qualitätsmanagement wurden mit OpenAI erstellt. Auch das Strassenmotiv zur beruflichen Laufbahn ist eine KI-generierte Illustration.
+
+Die illustrativen Bilder zeigen keine tatsächlichen Kundenprojekte, Mitarbeitenden oder Standorte der Mollenkopf Business Services GmbH.

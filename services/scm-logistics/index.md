@@ -1,6 +1,6 @@
 ---
 title: "Supply Chain Management & Logistik Schweiz | Mollenkopf"
-description: "Mollenkopf Business Services GmbH: Supply Chain Management & Logistik für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
+description: "Mollenkopf Business Services GmbH: Supply Chain Management & Logistik für KMU und grössere Unternehmen in der Deutsch- und Westschweiz. Beratung und Unterstützung vor Ort oder virtuell."
 canonical_url: "https://www.mollenkopf.ch/services/scm-logistics/"
 language: de-CH
 status: preview
@@ -43,7 +43,7 @@ Eigen- und Fremdleistungen analysieren, Handlungsoptionen bewerten und Entscheid
 Aus Peters
 beruflicher Praxis
 
-## WAMAS, Warenwirtschaft, SAP R/3.
+## Integration von Warenwirtschafts- und Distributionssystemen
 
 Erfahrung mit Systemeinführungen, Distributionskonzepten und der Verbindung von Logistik und IT.
 

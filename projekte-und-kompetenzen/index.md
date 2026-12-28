@@ -15,9 +15,9 @@ Produkt aus 35 Jahren Industrieerfahrung.
 
 Diese Kompetenzfelder stammen aus früheren beruflichen Aufgaben und geleiteten Projekten. Sie bilden das Fundament der Kerntätigkeiten der Mollenkopf Business Services GmbH.
 
-- WAMAS
 - Warenwirtschaft
-- SAP R/3, SD und MM
+- Systeme
+- Prozesse
 
 ## Warenflüsse und digitale Systeme.
 
@@ -29,6 +29,7 @@ Verantwortung für Beschaffung, Lagerung und Distribution sowie für Planung und
 
 Projektverantwortung bei der Einführung und Integration von WAMAS, Warenwirtschaftssystemen und SAP R/3 mit den Modulen SD und MM. Erfahrung mit Stammdatenmigration, Tourenplanung und der Verbindung von Logistik- und IT-Prozessen.
 
+[Peters berufliche Laufbahn](/mollenkopf-preview/ueber-mich/#laufbahn)
 - ISO 9001
 - ISO 14001
 - ISO 22000
@@ -43,9 +44,10 @@ Standortanalysen, Bau- und Infrastrukturprojekte sowie die Erneuerung von Logist
 
 Aufbau und Weiterentwicklung von Qualitätsmanagement und integrierten Managementsystemen. Erfahrung mit Zertifizierungsprojekten nach ISO 9001, ISO 14001 und ISO 22000 sowie Green Logistics.
 
-- Logistikdienstleistungen
-- Gastro und Food
-- Migros Industrie
+[Peters berufliche Laufbahn](/mollenkopf-preview/ueber-mich/#laufbahn)
+- Logistikdienstleistung
+- Personalführung
+- Geschäftsleitung
 
 ## Menschen und Geschäftsentwicklung.
 

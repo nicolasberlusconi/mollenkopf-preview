@@ -108,6 +108,22 @@
 .legal-opening{padding:32px 0 50px;background:var(--mist)}.legal-opening h1{font-size:clamp(2rem,4.2vw,3.5rem)}.legal-opening>.wrap>p{margin-top:24px}
 .legal-layout{display:grid;grid-template-columns:.6fr 1.4fr;gap:clamp(35px,7vw,100px);padding-block:var(--sub-space)}.legal-layout .sub-jumps{flex-direction:column;gap:0;border-top:0}.legal-layout .sub-jumps a{min-height:48px;padding:12px 0}
 .legal-reading{max-width:68ch}.legal-reading>section{padding:32px 0;border-top:1px solid var(--line)}.legal-reading>section:first-child{padding-top:0;border-top:0}.legal-reading>section:last-child{padding-bottom:0}.legal-reading h2{font-size:1.375rem;margin-bottom:20px}.legal-reading a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.privacy-pdf-link{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.privacy-document{padding-block:32px var(--sub-space)}
+.privacy-document-meta{font-size:.875rem;margin-bottom:18px}
+.privacy-viewer{border:1px solid #b7c9d2;min-width:0}
+.privacy-viewer-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:12px;background:#f5f8f8;border-bottom:1px solid #b7c9d2}
+.privacy-viewer-status{font-size:.875rem;line-height:1.5}
+.privacy-zoom{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.privacy-zoom button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:7px 10px;font-size:1.25rem;line-height:1;border:1px solid #9cb3bf;background:#fff;color:var(--navy);cursor:pointer}
+.privacy-zoom .privacy-fit{font-size:.875rem;padding-inline:12px}
+.privacy-zoom button:disabled{opacity:.45;cursor:default}.privacy-zoom output{min-width:43px;text-align:center;font-size:.875rem}
+.privacy-canvas-viewport{height:clamp(620px,80vh,960px);overflow:auto;overscroll-behavior:contain;background:#dce4e8;scrollbar-gutter:stable;padding:24px;min-width:0}
+.privacy-pdf-pages{width:fit-content;min-width:100%;display:flex;flex-direction:column;align-items:center;gap:24px}
+.privacy-pdf-page{background:#fff;box-shadow:0 2px 10px #142c4014;flex-shrink:0}
+.privacy-pdf-page canvas{display:block;max-width:none}
+.privacy-pdf-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:600px){.privacy-canvas-viewport{height:70vh;min-height:480px;padding:12px}.privacy-document{padding-top:24px}.privacy-pdf-pages{gap:16px}}
 @media(min-width:801px) and (max-width:1050px){
  .sub-jumps{gap:0 25px}.sub-role-layout{grid-template-columns:.75fr 1.25fr}.role-options>div{grid-template-columns:1fr;gap:10px}
  .management-network:before{inset:30px 20px}.management-node{padding:8px 10px}

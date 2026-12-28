@@ -11,8 +11,8 @@ robots: noindex, nofollow
 
 # Peter Mollenkopf.
 
-Führungserfahrung.
-Ein Blick für das Ganze.
+Führung mit Herz.
+Der Blick für das Ganze.
 
 35 Jahre Erfahrung in Logistik, Gastro und Unternehmensführung. Als unabhängiger Berater und Sparringspartner für Ihr Unternehmen.
 
@@ -27,7 +27,6 @@ Als Partner, Berater und Führungspersönlichkeit unterstütze ich Teams und Org
 Arbeitssprachen
 Deutsch
 Französisch
-Englisch
 
 ## Berufliche Laufbahn.
 
@@ -43,7 +42,7 @@ Inhaber und Geschäftsführer
 
 ### Sulser Logistics Solutions AG
 
-Geschäftsführer und Mitglied der Geschäftsleitung Sulser Group
+Geschäftsführer Sulser Logistics Solutions AG und Mitglied der Geschäftsleitung Sulser Group
 
 - 2021–2024
 
@@ -55,7 +54,7 @@ Leiter Supply Chain Management
 
 ### Scana Lebensmittel AG / Saviva AG
 
-Leiter Supply Chain Management, Nachhaltigkeit, Infrastruktur und Technik und Mitglied der Geschäftsleitung
+Leiter Supply Chain Management, Nachhaltigkeit, Infrastruktur und Technik, Mitglied der Geschäftsleitung
 
 - 1990–1999
 
@@ -63,17 +62,17 @@ Leiter Supply Chain Management, Nachhaltigkeit, Infrastruktur und Technik und Mi
 
 Leiter Logistikzentrum Regensdorf
 
-## Aus- und Weiterbildung.
+## Aus- und Weiterbildungen.
 
-Gastronomie, Logistik und unternehmerische Führung.
+Gastronomie, Logistik und unternehmerische Führung seit über 35 Jahren.
 
 2013–2015
 
-Management-Weiterbildung der M-Industrie: Malik Management, unternehmerische Führung und Change Management
+Management Weiterbildung: Malik Management, unternehmerische Führung und Change Management
 
 1999–2001
 
-Logistik- und Prozessmanagement, Hochschule für Wirtschaft, Technik und Verwaltung Zürich
+Bachelor (FH) in Logistik- und Prozessmanagement, Hochschule für Wirtschaft Zürich (HWZ)
 
 1992–1995
 
@@ -81,7 +80,7 @@ Weiterbildungen in Lageroptimierung, Logistik und Führung
 
 1988–1990
 
-Hotelfachschule Luzern
+Schweizerische Hotelfachschule Luzern (SHL)
 
 1982–1985
 

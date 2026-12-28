@@ -1,6 +1,6 @@
 ---
 title: "Supply Chain Optimierung & Management Support | Mollenkopf"
-description: "Mollenkopf Business Services GmbH: Supply Chain Optimierung und Management Support in der Deutschschweiz. 35 Jahre Erfahrung in Logistik, Gastro und Unternehmensführung."
+description: "Mollenkopf Business Services GmbH: Supply Chain Optimierung und Management Support in der Deutsch- und Westschweiz. 35 Jahre Erfahrung in Logistik, Gastro und Unternehmensführung."
 canonical_url: "https://www.mollenkopf.ch/"
 language: de-CH
 status: preview
@@ -15,7 +15,7 @@ Supply Chain Optimierung und Management Support
 
 Wir unterstützen KMU-Unternehmen bei der Analyse, Optimierung und Weiterentwicklung ihrer Geschäftsprozesse und Organisation. Unser Fokus liegt auf praxisnahen, wirtschaftlich sinnvollen und nachhaltig umsetzbaren Lösungen.
 
-[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Leistungen entdecken](/mollenkopf-preview/#leistungen)   Für KMU und grössere Unternehmen Basel, Zürich und St. Gallen
+[Kontakt aufnehmen](/mollenkopf-preview/kontakt/) [Leistungen entdecken](/mollenkopf-preview/#leistungen)   Für KMU und grössere Unternehmen Basel, Zürich, St. Gallen und Lausanne
 
 ## Wie wir Sie unterstützen können.
 
@@ -33,7 +33,7 @@ Beschaffung, Lagerung und Distribution als Ganzes betrachten. Engpässe erkennen
 - Gastro & Food
 - In- & Outsourcing
 
-Mehr zur Unterstützung
+Erfahren Sie mehr
 
 [Mehr erfahren](/mollenkopf-preview/services/scm-logistics/)
 
@@ -41,13 +41,13 @@ Geschäftsleitung und Organisationsberatung
 
 ### Strategie & Management Support
 
-Eine erfahrene Aussensicht für Geschäftsleitung und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
+Eine erfahrene Aussensicht für Geschäftsleitungen und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
 
 - Unternehmensberatung
 - Personal
 - Interim Management
 
-Mehr zur Unterstützung
+Erfahren Sie mehr
 
 [Mehr erfahren](/mollenkopf-preview/services/strategie_management/)
 
@@ -61,7 +61,7 @@ Digitalisierung, Prozesse und Infrastruktur weiterentwickeln. Mit klaren Verantw
 - Qualitätsmanagement
 - Zertifizierungen
 
-Mehr zur Unterstützung
+Erfahren Sie mehr
 
 [Mehr erfahren](/mollenkopf-preview/services/projekt_qualitaetsmanagement/)
 
@@ -71,7 +71,7 @@ Illustrative Bildwelten zu den Leistungsbereichen.
 
 Einige Beispiele aus früheren Aufgaben und geleiteten Projekten. Auf dieser Erfahrung baut die Expertise der Mollenkopf Business Services GmbH auf.
 
-Systemeinführungen WAMAS, Warenwirtschaft und SAP R/3.
+Systemeinführungen Erfahrung mit Warenwirtschafts- und Distributionssystemen.
 
 Projektleitung bei der Einführung und Integration von Lager- und Warenwirtschaftssystemen. Erfahrung mit SAP R/3 in den Modulen SD und MM.
 
@@ -79,11 +79,11 @@ Teams und Standorte Verantwortung für über 300 Mitarbeitende.
 
 Langjährige Führungserfahrung in personalintensiven Bereichen an mehreren Schweizer Standorten. Dazu gehören Personalplanung, Rekrutierung und Schulung.
 
-Infrastrukturprojekte Logistikinfrastruktur im laufenden Betrieb erneuert.
+Infrastrukturprojekte Logistikinfrastrukturen im laufenden Betrieb erneuert.
 
 Standortanalysen, Bau- und Infrastrukturprojekte mit Verantwortung für Planung, Budgetierung und Koordination.
 
-Qualitätsmanagement Projekterfahrung mit ISO 9001, 14001 und 22000.
+Qualitätsmanagement Zertifikationserfahrung u.a. mit ISO 9001, 14001 und 22000.
 
 Aufbau und Weiterentwicklung von Qualitätsmanagement und integrierten Managementsystemen. Dazu kommen Erfahrungen mit Green Logistics.
 
@@ -107,7 +107,7 @@ Leiter Supply Chain Management
 
 2025–2026 **Sulser Logistics Solutions AG**
 
-Geschäftsführer und Mitglied der Geschäftsleitung Sulser Group
+Geschäftsführer Sulser Logistics Solutions AG und Mitglied der Geschäftsleitung Sulser Group
 
 Arbeitsweise
 
@@ -135,17 +135,17 @@ Abläufe prüfen, Rückmeldungen aufnehmen und die vorhandene Struktur weiter ve
 
 Für welche Unternehmen sind unsere Services geeignet?
 
-Die Mollenkopf Business Services GmbH unterstützt KMU und grössere Unternehmen. Ein besonderer Erfahrungsschwerpunkt liegt in Supply Chain Management, Gastronomie, Hotellerie, Food, Handel und Logistik.
+Die Mollenkopf Business Services GmbH unterstützt KMU und grössere Unternehmen. Ein besonderer Fokus liegt auf Supply Chain Management, Gastronomie, Hotellerie, Food und Logistikbereichen.
 
 In welcher Region sind wir tätig?
 
-Der Schwerpunkt liegt in der Deutschschweiz, insbesondere im Raum Basel, Zürich und St. Gallen. Die Zusammenarbeit ist persönlich vor Ort und virtuell möglich.
+Der Schwerpunkt liegt in der Deutsch- und Westschweiz, insbesondere im Raum Basel, Zürich, St. Gallen und Lausanne. Die Zusammenarbeit ist persönlich vor Ort oder virtuell möglich.
 
 Welche Rolle können wir übernehmen?
 
 Je nach Aufgabe unterstützt Peter als externer Berater, strategischer Sparringspartner für Führungsteams, Projektleiter, Leadership Coach oder im Rahmen eines Interim-Mandats.
 
-Wie nehme ich Kontakt auf?
+Wie nehmen Sie Kontakt auf?
 
 Schreiben Sie uns an peter@mollenkopf.ch oder nehmen Sie über LinkedIn Kontakt auf. Beschreiben Sie kurz Ihre Situation und die Unterstützung, die Sie suchen.
 
@@ -157,4 +157,3 @@ Eine Frage, ein Vorhaben oder eine neue Perspektive. Erzählen Sie uns, wo Sie s
 
 Mollenkopf Business Services GmbH
 Hutgasse 4 · 4001 Basel
-Persönlich vor Ort und virtuell.

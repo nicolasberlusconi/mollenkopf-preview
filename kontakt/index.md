@@ -1,6 +1,6 @@
 ---
 title: "Kontakt | Peter Mollenkopf, Basel"
-description: "Kontaktieren Sie uns per E-Mail oder LinkedIn. Mollenkopf Business Services GmbH: Supply Chain Optimierung und Management Support in Basel und der Deutschschweiz."
+description: "Kontaktieren Sie uns per E-Mail oder LinkedIn. Mollenkopf Business Services GmbH: Supply Chain Optimierung und Management Support in der Deutsch- und Westschweiz."
 canonical_url: "https://www.mollenkopf.ch/kontakt/"
 language: de-CH
 status: preview
@@ -25,4 +25,5 @@ Wir freuen uns auf Ihre Nachricht.
 
 Mollenkopf Business Services GmbH
 Hutgasse 4
-4001 Basel, Schweiz
+4001 Basel
+Schweiz

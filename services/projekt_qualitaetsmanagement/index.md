@@ -1,6 +1,6 @@
 ---
 title: "Projekt- & Qualitätsmanagement Schweiz | Mollenkopf"
-description: "Mollenkopf Business Services GmbH: Projekt- & Qualitätsmanagement für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
+description: "Mollenkopf Business Services GmbH: Projekt- & Qualitätsmanagement für KMU und grössere Unternehmen in der Deutsch- und Westschweiz. Beratung und Unterstützung vor Ort oder virtuell."
 canonical_url: "https://www.mollenkopf.ch/services/projekt_qualitaetsmanagement/"
 language: de-CH
 status: preview

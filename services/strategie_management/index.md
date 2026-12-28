@@ -1,6 +1,6 @@
 ---
 title: "Management Support & Strategieberatung | Mollenkopf"
-description: "Mollenkopf Business Services GmbH: Strategie & Management Support für KMU und grössere Unternehmen in Basel und der Deutschschweiz. Beratung und Unterstützung vor Ort oder virtuell."
+description: "Mollenkopf Business Services GmbH: Strategie & Management Support für KMU und grössere Unternehmen in der Deutsch- und Westschweiz. Beratung und Unterstützung vor Ort oder virtuell."
 canonical_url: "https://www.mollenkopf.ch/services/strategie_management/"
 language: de-CH
 status: preview
@@ -11,7 +11,7 @@ robots: noindex, nofollow
 
 # Strategie & Management Support
 
-Eine erfahrene Aussensicht für Geschäftsleitung und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
+Eine erfahrene Aussensicht für Geschäftsleitungen und Führungsteams. Als externer Berater, strategischer Sparringspartner oder Unterstützung bei operativen Führungsaufgaben.
 
 [Ihre Aufgabe besprechen](/mollenkopf-preview/kontakt/)
 

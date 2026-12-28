@@ -14,5 +14,22 @@
       "career-road-640.webp",
       "career-road-1200.webp"
     ]
+  },
+  "vector_logos": {
+    "source": "Client-supplied Logo_text.jpeg and Logo_icon.jpeg",
+    "date": "2026-12-28",
+    "method": "Reconstructed vector geometry and outlined original lettering; no embedded raster or font dependency",
+    "files": [
+      "mollenkopf-logo.svg",
+      "mollenkopf-icon.svg"
+    ],
+    "notes": "Both variants use full-lockup M proportions. Original JPEG artwork retained. Small contour/gradient reconstruction differences documented in delivery/logos-v3/README.txt."
+  },
+  "pdf_viewer": {
+    "library": "Mozilla PDF.js",
+    "version": "6.5.438",
+    "source": "https://www.npmjs.com/package/pdfjs-dist",
+    "license": "Apache-2.0",
+    "purpose": "Render the supplied privacy PDF locally; no third-party viewer or remote document upload."
   }
 }

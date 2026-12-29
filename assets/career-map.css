@@ -1,0 +1,16 @@
+/* The approved picture and its five matching, chronological career entries. */
+.career-map-section{background:#edf3f4;padding-block:var(--sub-space,clamp(40px,5vw,72px))}
+.career-map-heading{margin-bottom:36px}.career-map-heading h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;letter-spacing:-.05em}.career-map-heading h2{font-size:clamp(1.85rem,3.1vw,2.8rem);line-height:1.16;letter-spacing:-.045em}.career-map-heading p{font-size:1.125rem;margin-top:16px}
+.career-map-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:clamp(40px,6vw,88px);align-items:start}
+.career-map-figure{margin:0;min-width:0}.career-map-figure img{display:block;width:100%;height:auto;aspect-ratio:600/560;object-fit:contain}.career-map-figure figcaption{color:#49606e;font-size:.875rem;line-height:1.6;max-width:42ch;margin:8px 0 0}
+.career-map-stops{list-style:none;margin:0;padding:0}
+.career-map-stops li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:20px;position:relative;padding-bottom:30px;min-width:0}
+.career-map-stops li:last-child{padding-bottom:0}.career-map-stops li:not(:last-child):before{content:'';position:absolute;top:37px;bottom:5px;left:17.5px;width:1px;background:#abc3cf}
+.career-map-step{display:flex;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:#fff;border:1px solid #84aabc;color:#174e6c;font-size:1rem;line-height:1;font-weight:600;z-index:1}
+.career-map-stops li:last-child .career-map-step{background:#086ca8;border-color:#086ca8;color:#fff}
+.career-map-year{font-size:.875rem;font-weight:550;color:#2a657e;line-height:1.6;padding-top:5px}
+.career-map-stops h2,.career-map-stops h3{font-size:clamp(1.125rem,1.65vw,1.4rem);line-height:1.4;margin-top:8px;letter-spacing:-.025em;font-weight:550}
+.career-map-role{font-size:1rem;line-height:1.65;margin-top:8px;max-width:45ch}
+@media(max-width:800px){.career-map-layout{grid-template-columns:1fr;gap:32px}.career-map-figure{width:100%;max-width:500px;justify-self:center}.career-map-heading{margin-bottom:20px}.career-map-heading p{font-size:1rem}.career-map-stops{max-width:600px}.career-map-figure figcaption{max-width:none}.career-map-stops li{gap:16px;padding-bottom:28px}}
+@media(max-width:380px){.career-map-stops li{grid-template-columns:30px minmax(0,1fr);gap:12px}.career-map-step{width:30px;height:30px}.career-map-stops li:not(:last-child):before{left:14.5px;top:31px}.career-map-year{padding-top:3px}.career-map-stops h2,.career-map-stops h3{font-size:1.125rem}}
+@media print{.career-map-stops li{break-inside:avoid}}

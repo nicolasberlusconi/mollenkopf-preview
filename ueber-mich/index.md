@@ -32,35 +32,45 @@ Französisch
 
 Ihre Logistik – meine Leidenschaft.
 
-- ab 2027
+-
 
-### Mollenkopf Business Services GmbH
+1990–1999
 
-Inhaber und Geschäftsführer
+### Scana Lebensmittel AG / Saviva AG
 
-- 2025–2026
+Leiter Logistikzentrum Regensdorf
 
-### Sulser Logistics Solutions AG
+-
 
-Geschäftsführer Sulser Logistics Solutions AG und Mitglied der Geschäftsleitung Sulser Group
-
-- 2021–2024
-
-### Demaurex SA / Aligro
-
-Leiter Supply Chain Management
-
-- 1999–2020
+1999–2020
 
 ### Scana Lebensmittel AG / Saviva AG
 
 Leiter Supply Chain Management, Nachhaltigkeit, Infrastruktur und Technik, Mitglied der Geschäftsleitung
 
-- 1990–1999
+-
 
-### Scana Lebensmittel AG / Saviva AG
+2021–2024
 
-Leiter Logistikzentrum Regensdorf
+### Demaurex SA / Aligro
+
+Leiter Supply Chain Management
+
+-
+
+2025–2026
+
+### Sulser Logistics Solutions AG
+
+Geschäftsführer Sulser Logistics Solutions AG und Mitglied der Geschäftsleitung Sulser Group
+
+-
+
+ab 2027
+
+### Mollenkopf Business Services GmbH
+
+Inhaber und Geschäftsführer
 
 ## Aus- und Weiterbildungen.
 

@@ -26,8 +26,6 @@ Schweiz
 
 ## Bildnachweise
 
-Porträt von Peter Mollenkopf und Logo: Bildmaterial der Mollenkopf Business Services GmbH. Die Vektorfassung des Logos basiert auf der bereitgestellten Vorlage.
+Porträt von Peter Mollenkopf und Logo: Bildmaterial der Mollenkopf Business Services GmbH.
 
-Die Illustrationen zu Supply Chain Management und Logistik, Strategie und Management Support sowie Projekt- und Qualitätsmanagement wurden mit OpenAI erstellt. Auch das Strassenmotiv zur beruflichen Laufbahn ist eine KI-generierte Illustration.
-
-Die illustrativen Bilder zeigen keine tatsächlichen Kundenprojekte, Mitarbeitenden oder Standorte der Mollenkopf Business Services GmbH.
+Sämtliche Illustrationen und Schema wurden mit KI erstellt und zeigen keine tatsächlichen Kundenprojekte, Mitarbeitenden oder Standorte der Mollenkopf Business Services GmbH.

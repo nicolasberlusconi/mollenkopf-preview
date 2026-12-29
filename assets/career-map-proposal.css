@@ -1,0 +1,20 @@
+/* Isolated review concept: no selector changes the existing profile page. */
+.proposal-notice{background:#092e50;color:#eef6f9;font-size:.875rem;line-height:1.5}
+.proposal-notice>.wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:16px}
+.proposal-notice span{font-weight:550}.proposal-notice a{text-decoration:underline;text-underline-offset:4px;padding-block:6px}
+.map-proposal{background:#edf3f4;padding:clamp(40px,5vw,72px) 0}
+.map-heading{margin-bottom:36px}.map-heading h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;letter-spacing:-.05em}.map-heading p{font-size:1.125rem;margin-top:16px}
+.map-composition{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:clamp(40px,6vw,88px);align-items:start}
+.map-figure{position:sticky;top:calc(var(--header-height) + 26px);margin:0;min-width:0}
+.map-figure img{width:100%;height:auto}.map-figure figcaption{color:#49606e;font-size:.875rem;line-height:1.6;max-width:42ch;margin:8px 0 0}
+.map-career{list-style:none;margin:0;padding:0}
+.map-career li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:20px;position:relative;padding-bottom:30px;min-width:0}
+.map-career li:last-child{padding-bottom:0}.map-career li:not(:last-child):before{content:'';position:absolute;top:37px;bottom:5px;left:17.5px;width:1px;background:#abc3cf}
+.map-step{display:flex;width:36px;height:36px;border-radius:50%;align-items:center;justify-content:center;background:#fff;border:1px solid #84aabc;color:#174e6c;font-size:1rem;line-height:1;font-weight:600;z-index:1}
+.map-career li:last-child .map-step{background:#086ca8;border-color:#086ca8;color:#fff}
+.map-year{font-size:.875rem;font-weight:550;color:#2a657e;line-height:1.6;padding-top:5px}
+.map-career h2{font-size:clamp(1.125rem,1.65vw,1.4rem);line-height:1.4;margin-top:8px;letter-spacing:-.025em;font-weight:550}
+.map-role{font-size:1rem;line-height:1.65;margin-top:8px;max-width:45ch}
+.proposal-explanation{padding-block:32px 48px}.proposal-explanation p{max-width:78ch;font-size:.875rem;line-height:1.75}
+@media(max-width:800px){.map-composition{grid-template-columns:1fr;gap:32px}.map-figure{position:static;max-width:500px;justify-self:center}.map-heading{margin-bottom:20px}.map-heading p{font-size:1rem}.map-career{max-width:600px}.proposal-notice>.wrap{align-items:start;flex-direction:column;gap:4px}.map-figure figcaption{max-width:none}.map-career li{gap:16px;padding-bottom:28px}}
+@media(max-width:380px){.map-career li{grid-template-columns:30px minmax(0,1fr);gap:12px}.map-step{width:30px;height:30px}.map-career li:not(:last-child):before{left:14.5px;top:31px}.map-year{padding-top:3px}.map-career h2{font-size:1.125rem}}

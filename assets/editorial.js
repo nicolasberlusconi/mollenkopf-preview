@@ -3,35 +3,38 @@
   if (!root) return;
   const model = JSON.parse(root.querySelector('#workflow-model').textContent);
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const compact = window.matchMedia('(max-width: 600px)');
+  const compact = window.matchMedia('(max-width: 950px)');
   const nodes = [...root.querySelectorAll('[data-node]')];
   const paths = [...root.querySelectorAll('path[data-edge]')];
   const nodeLabels = [...root.querySelectorAll('[data-node-label]')];
   const buttons = [...root.querySelectorAll('[data-stage]')];
   const copies = [...root.querySelectorAll('[data-stage-copy]')];
   const panel = root.querySelector('.flow-panel');
+  const track = root.querySelector('.flow-scroll-track');
+  const progressBars = [...root.querySelectorAll('.stage-progress > span')];
+  const hint = root.querySelector('.flow-hint');
   const status = root.querySelector('.flow-status');
   const announcement = root.querySelector('.stage-announcement');
   const description = root.querySelector('#network-description');
   const sceneNote = root.querySelector('.network-scene-note');
   const svg = root.querySelector('.network-svg');
-  let stage = 0;
-  let visible = false;
-  let hoverPaused = false;
-  let focusPaused = false;
-  let cycleTimer = null;
+  let stage = -1;
+  let visible = true;
   let frame = null;
   let transition = null;
-  let selectedTransition = false;
+  let scrollFrame = null;
+  let manualAnchor = null;
+  let start = 0;
+  let travel = 1;
+  let pinned = false;
   let positions = model.nodes.map(node => node.positions[0].slice());
   const nodeMask = index => model.nodes.map(node => Number(model.scenes[index].nodes.includes(node.id)));
   const edgeMask = index => model.edges.map(edge => Number(edge.stages.includes(index)));
+  const clamp = value => Math.max(0, Math.min(1, value));
   let nodeAlpha = nodeMask(0);
   let edgeAlpha = edgeMask(0);
-  const interactionPaused = () => hoverPaused || focusPaused;
-  const canAnimate = () => visible && !reduce.matches && (!interactionPaused() || selectedTransition);
   const point = (position, area) => compact.matches
-    ? [100 + (position[1] - 100) * 650 / 340, area * 300 + 150]
+    ? [330 + (position[1] - 100) * 1.3, area * 180 + 90]
     : position;
   const curve = edge => {
     const a = point(positions[edge.from], model.nodes[edge.from].area);
@@ -65,51 +68,12 @@
       label.hidden = nodeAlpha[i] < .03;
       label.style.opacity = nodeAlpha[i].toFixed(3);
       label.style.left = (x / 850 * 100) + '%';
-      label.style.top = (y / (compact.matches ? 1200 : 520) * 100) + '%';
+      label.style.top = (y / (compact.matches ? 720 : 520) * 100) + '%';
     });
   };
-  const clearCycle = () => { clearTimeout(cycleTimer); cycleTimer = null; };
-  const schedule = () => {
-    clearCycle();
-    const automatic = visible && !reduce.matches && !interactionPaused();
-    root.classList.toggle('is-autoplay', automatic);
-    if (automatic) cycleTimer = setTimeout(() => select((stage + 1) % model.scenes.length), model.cycleDuration);
-  };
   const snapshot = () => ({positions:positions.map(p => p.slice()),nodes:nodeAlpha.slice(),edges:edgeAlpha.slice()});
-  const tick = now => {
-    if (!transition || !canAnimate()) { frame = null; return; }
-    const progress = Math.min((now - transition.start) / model.transitionDuration, 1);
-    const t = progress < .5 ? 4 * progress ** 3 : 1 - (-2 * progress + 2) ** 3 / 2;
-    positions = transition.from.positions.map((p,i) => p.map((v,axis) => v + (model.nodes[i].positions[stage][axis] - v) * t));
-    nodeAlpha = transition.from.nodes.map((v,i) => v + (transition.nodes[i] - v) * t);
-    edgeAlpha = transition.from.edges.map((v,i) => v + (transition.edges[i] - v) * t);
-    render();
-    if (progress < 1) frame = requestAnimationFrame(tick);
-    else { frame = null; transition = null; selectedTransition = false; }
-  };
-  const snapToStage = () => {
-    positions = model.nodes.map(node => node.positions[stage].slice());
-    nodeAlpha = nodeMask(stage);
-    edgeAlpha = edgeMask(stage);
-    transition = null;
-    selectedTransition = false;
-    render();
-  };
-  const updateMotion = () => {
-    root.classList.toggle('is-reduced-motion', reduce.matches);
-    root.classList.toggle('is-interaction-paused', interactionPaused());
-    status.textContent = 'Schritt ' + (stage + 1) + ' von 4 · ' + (reduce.matches ? 'Statische Ansicht' : interactionPaused() ? 'Ansicht angehalten' : 'Automatischer Ablauf');
-    cancelAnimationFrame(frame);
-    frame = null;
-    if (reduce.matches) snapToStage();
-    else if (transition && canAnimate()) {
-      transition.from = snapshot();
-      transition.start = performance.now();
-      frame = requestAnimationFrame(tick);
-    }
-    schedule();
-  };
-  const select = (next, requested = false) => {
+  const setScene = next => {
+    if (stage === next) return;
     stage = next;
     const scene = model.scenes[stage];
     root.dataset.flowStage = scene.id;
@@ -122,56 +86,118 @@
     copies.forEach((copy,i) => { copy.hidden = i !== stage; });
     description.textContent = scene.description;
     sceneNote.textContent = scene.note;
+  };
+  const blend = (from, to, amount) => {
+    positions = from.positions.map((p,i) => p.map((v,axis) => v + (model.nodes[i].positions[to][axis] - v) * amount));
+    const targetNodes = nodeMask(to), targetEdges = edgeMask(to);
+    nodeAlpha = from.nodes.map((v,i) => v + (targetNodes[i] - v) * amount);
+    edgeAlpha = from.edges.map((v,i) => v + (targetEdges[i] - v) * amount);
+    render();
+  };
+  const sceneSnapshot = index => ({positions:model.nodes.map(node => node.positions[index].slice()),nodes:nodeMask(index),edges:edgeMask(index)});
+  const stopTransition = () => {
     cancelAnimationFrame(frame);
     frame = null;
-    selectedTransition = requested;
-    if (reduce.matches || !visible) snapToStage();
-    else transition = {from:snapshot(),nodes:nodeMask(stage),edges:edgeMask(stage),start:performance.now()};
-    updateMotion();
+    transition = null;
   };
-  buttons.forEach((button,i) => button.addEventListener('click', () => {
-    select(i, true);
-    announcement.textContent = (copies[i].innerText || copies[i].textContent).trim() + ' ' + model.scenes[i].note;
-  }));
-  const hasKeyboardFocus = element => element !== root && root.contains(element) && !!element?.matches?.(':focus-visible');
-  root.addEventListener('focusin', event => { focusPaused = hasKeyboardFocus(event.target); updateMotion(); });
-  root.addEventListener('focusout', () => queueMicrotask(() => {
-    focusPaused = hasKeyboardFocus(document.activeElement);
-    updateMotion();
-  }));
-  panel.addEventListener('pointerenter', event => {
-    if (event.pointerType !== 'mouse') return;
-    hoverPaused = true;
-    selectedTransition = false;
-    updateMotion();
-  });
-  panel.addEventListener('pointerleave', event => {
-    if (event.pointerType !== 'mouse') return;
-    hoverPaused = false;
-    updateMotion();
-  });
-  reduce.addEventListener('change', updateMotion);
+  const updateStatus = manual => {
+    root.classList.toggle('is-manual', manual);
+    status.textContent = 'Schritt ' + (stage + 1) + ' von 4 · ' + (reduce.matches ? 'Statische Ansicht' : manual ? 'Ausgewählter Schritt' : 'Mit dem Scrollen');
+    hint.textContent = reduce.matches ? 'Einen Schritt auswählen.' : 'Scrollen oder einen Schritt auswählen.';
+  };
+  const tick = now => {
+    if (!transition || !visible) { frame = null; return; }
+    const t = clamp((now - transition.start) / 520);
+    blend(transition.from, stage, 1 - (1 - t) ** 3);
+    if (t < 1) frame = requestAnimationFrame(tick);
+    else { frame = null; transition = null; }
+  };
+  const select = next => {
+    stopTransition();
+    const from = snapshot();
+    setScene(next);
+    // A deliberate step selection navigates within the sticky interval. The panel
+    // stays in place and the next native scroll continues from the selected scene.
+    if (pinned) window.scrollTo({top:start + travel * (next + .5) / model.scenes.length, behavior:'instant'});
+    manualAnchor = window.scrollY;
+    progressBars.forEach((bar,i) => { bar.style.transform = `scaleX(${i <= next ? 1 : 0})`; });
+    updateStatus(true);
+    if (reduce.matches || !visible) blend(from, stage, 1);
+    else {
+      transition = {from, start:performance.now()};
+      frame = requestAnimationFrame(tick);
+    }
+    announcement.textContent = (copies[next].innerText || copies[next].textContent).trim() + ' ' + model.scenes[next].note;
+  };
+  const updateScroll = () => {
+    scrollFrame = null;
+    if (!visible || reduce.matches || document.hidden) return;
+    if (manualAnchor !== null && Math.abs(window.scrollY - manualAnchor) < 24) return;
+    manualAnchor = null;
+    stopTransition();
+    const progress = clamp((window.scrollY - start) / travel);
+    const segment = progress * model.scenes.length;
+    const next = Math.min(model.scenes.length - 1, Math.floor(segment));
+    const local = Math.min(1, segment - next);
+    setScene(next);
+    // Each stage has a short scroll-driven transformation and a longer reading interval.
+    const t = next === 0 ? 1 : clamp(local / .38);
+    blend(sceneSnapshot(Math.max(0, next - 1)), next, t * t * (3 - 2 * t));
+    progressBars.forEach((bar,i) => { bar.style.transform = `scaleX(${clamp(segment - i)})`; });
+    root.style.setProperty('--flow-progress', String(progress));
+    root.dataset.scrollProgress = progress.toFixed(3);
+    updateStatus(false);
+  };
+  const requestScroll = () => {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(updateScroll);
+  };
+  const measure = () => {
+    const header = document.querySelector('.site-header');
+    const top = (header?.getBoundingClientRect().height || 0) + 8;
+    const panelHeight = panel.getBoundingClientRect().height;
+    const viewport = window.innerHeight;
+    pinned = !reduce.matches && panelHeight <= viewport - top - 12;
+    root.classList.toggle('is-scroll-pinned', pinned);
+    root.classList.toggle('is-reduced-motion', reduce.matches);
+    root.style.setProperty('--flow-top', top + 'px');
+    travel = pinned ? Math.round(Math.max(640, Math.min(1050, viewport * 1.15))) : Math.max(300, panelHeight * .72);
+    track.style.height = pinned ? (panelHeight + travel) + 'px' : '';
+    start = track.getBoundingClientRect().top + window.scrollY - (pinned ? top : viewport * .25);
+    root.dataset.scrollMode = reduce.matches ? 'reduced' : pinned ? 'pinned' : 'inline';
+    if (reduce.matches) {
+      stopTransition();
+      blend(sceneSnapshot(stage), stage, 1);
+      updateStatus(manualAnchor !== null);
+    } else requestScroll();
+  };
+  buttons.forEach((button,i) => button.addEventListener('click', () => select(i)));
+  window.addEventListener('scroll', requestScroll, {passive:true});
+  window.addEventListener('resize', measure, {passive:true});
+  reduce.addEventListener('change', measure);
   compact.addEventListener('change', () => {
-    svg.setAttribute('viewBox', compact.matches ? '0 0 850 1200' : '0 0 850 520');
-    snapToStage();
-    updateMotion();
+    svg.setAttribute('viewBox', compact.matches ? '0 0 850 720' : '0 0 850 520');
+    render();
+    measure();
   });
-  const setVisible = next => {
-    visible = next && !document.hidden;
-    root.classList.toggle('is-in-view', visible);
-    if (!visible) {
-      clearCycle();
-      root.classList.toggle('is-autoplay', false);
-      cancelAnimationFrame(frame);
-      frame = null;
-    } else updateMotion();
-  };
-  let intersecting = false;
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver(entries => { intersecting = entries[0].isIntersecting; setVisible(intersecting); }, {threshold:.12}).observe(root);
-  } else { intersecting = true; setVisible(true); }
-  document.addEventListener('visibilitychange', () => setVisible(intersecting));
+    new IntersectionObserver(entries => {
+      visible = entries[0].isIntersecting && !document.hidden;
+      root.classList.toggle('is-in-view', visible);
+      if (!visible) stopTransition();
+      else requestScroll();
+    }, {threshold:0}).observe(root);
+  }
+  document.addEventListener('visibilitychange', () => {
+    visible = !document.hidden;
+    if (!visible) stopTransition();
+    else requestScroll();
+  });
+  // Font loading and viewport changes can alter the sticky panel's available height.
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(panel);
+  document.fonts?.ready.then(measure);
   root.dataset.motionReady = 'true';
-  svg.setAttribute('viewBox', compact.matches ? '0 0 850 1200' : '0 0 850 520');
-  select(0);
+  svg.setAttribute('viewBox', compact.matches ? '0 0 850 720' : '0 0 850 520');
+  setScene(0);
+  render();
+  measure();
 })();
